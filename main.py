@@ -1,94 +1,116 @@
 """Explain Your Job to Grandma in One Line -- make.fun bounty entry.
 
+Rebuilt from scratch in a fresh session after the bounty opened
+(17 Dec 2026 07:05 WIB). The previous line was not reused; the winner
+below was picked on merit from a new workshop.
+
 Brief: one sentence, at most 25 words, explaining a modern job so a
 grandmother both understands it and laughs. Judged pairwise: the line
 must genuinely explain a modern job for grandma; beyond that the
 funnier, more relatable and more original line wins, with plain words
 and tight phrasing settling the rest.
 
-Workshop
---------
-Angles: instant clarity first, then laugh. Use domestic language a
-grandmother already owns -- keys under mats, raising children, church
-groups, opening parcels -- with the absurd twist landing last.
-Penalised stock lines: "I fix computers", "I turn coffee into code",
-"doctor for computers", "I teach computers to think", "I argue with a
-robot all day" (familiar, unspecific). Avoided jobs that need jargon
-to parse (SEO, DevOps, Scrum) unless the analogy does all the work.
+Workshop (six text turns)
+-------------------------
+Turn 1 -- angles and stock penalty. Grandma-first test: could she
+picture the work from the words alone, with no jargon to decode?
+Best material lives where a new job collides with her world --
+funerals, soap, spare rooms, teenagers, dogs, tea. The laugh should
+land in the final few words, not need a footnote. Penalised as stock
+and excluded from the shortlist: "I fix computers", "I turn coffee
+into code", "doctor for computers", "I teach computers to think",
+"I do something with computers", the polite-robot prompt engineer,
+and the ethical hacker who scolds you about the key under the mat --
+all familiar enough that a pairwise voter has heard them before.
 
-Candidates (clarity / humor / originality / brevity, each /10):
- 1. Prompt engineer: "Grandma, companies pay me to ask a very clever
-    robot questions politely, because if I'm rude it confidently makes
-    things up." 9/8/8/7
- 2. Data analyst: "I stare at thousands of numbers until they confess
-    why everyone bought more socks in July." 6/8/8/9
- 3. Cloud engineer: "I keep other people's filing cabinets in a
-    warehouse nobody can point to, and panic when it rains inside."
-    7/8/8/7
- 4. UX designer: "I move buttons on phone screens until strangers
-    stop pressing the wrong one and blaming themselves." 9/7/7/8
- 5. Influencer: "Strangers pay me to film myself opening free boxes
-    and act surprised by things I ordered." 9/9/7/9
- 6. Social-media manager: "I write jokes for a shoe company online,
-    then apologise when the shoes offend somebody." 9/8/8/9
- 7. Ethical hacker: "Companies pay me to break into their computers
-    legally, then scold them for leaving the key under the mat."
-    9/9/7/7
- 8. Product manager: "I attend meetings about an app, translate
-    everyone's wishes into a list, then get blamed when the list
-    changes." 7/8/7/7
- 9. QA tester: "I press every button wrong on purpose so customers
-    can't discover new ways to break the app first." 8/8/7/8
-10. SEO specialist: "I arrange words on websites so Google
-    introduces them to strangers before their competitors." 6/6/7/8
-11. AI trainer / data labeller: "I spend all day telling a robot
-    'that's a cat, that's a bus,' so it can grow up and take my
-    job." 9/10/9/7
-12. Content moderator: "I look at the internet's worst photos all
-    day so your church group never has to." 9/7/8/9
-13. Site-reliability engineer: "I babysit the website at 3 a.m. so
-    when it falls over, I can pick it up before breakfast." 8/8/7/8
-14. Crypto trader: "I buy invisible coins, watch a graph panic, and
-    call staring at my phone 'research'." 8/8/6/9
-15. Scrum master: "I run meetings asking grown adults what they did
-    yesterday, like a teacher whose class earns more than her."
-    8/8/8/7
-16. Drone-delivery operator: "I fly lunch to strangers by remote
-    control and apologise to trees along the way." 9/8/8/9
+Turn 2 -- candidates 1-8 (clarity / humor / originality / brevity,
+each /10):
+ 1. Dating-app designer: "Grandma, I build dating apps where young
+    people reject each other by swiping, then complain nobody wants
+    commitment." 9/10/8/9 -- generational punchline, "swiping" is
+    the one word grandma may not own.
+ 2. Digital-detox coach: "People pay me online to teach them how to
+    spend less time online." 10/8/7/10 -- perfect paradox, but the
+    paradox shape is a known joke and the job itself is niche
+    enough that voters may doubt it is real work.
+ 3. Recommendation engineer: "I teach your phone to guess what
+    you'll watch next, then pretend you chose it yourself."
+    9/8/8/9 -- relatable, slightly accusatory.
+ 4. Influencer: "Companies pay me to hold their soap near my face
+    online and call it my morning routine." 9/9/8/9 -- strong
+    visual, crowded field.
+ 5. Rideshare driver: "My phone tells me where strangers want to
+    go, I drive them there, then we silently grade each other."
+    10/8/7/8 -- instantly clear, gentle rather than sharp.
+ 6. Livestreamer: "Thousands watch me play video games live and
+    pay me to read their names out loud." 9/8/7/9 -- absurd but
+    the absurdity is the whole joke.
+ 7. Online reputation manager: "Rich people pay me to bury
+    embarrassing stories about them under boring stories about
+    them." 9/9/8/10 -- tight, cynical, "bury" does double duty.
+ 8. Cloud engineer: "I rent invisible filing cabinets to companies
+    and charge extra when they need a bigger invisible cabinet."
+    8/8/8/9 -- good image, explains storage more than the job.
 
-Head-to-head: influencer (#5) is the fastest laugh but a crowded
-field; ethical hacker (#7) has the best single grandma image (key
-under the mat) yet is a well-worn explainer; prompt engineer (#1) is
-the most 2026 job but needs the longest setup. AI trainer (#11) wins
-on understands-and-laughs: labelling cats and buses needs zero
-jargon, "grow up" casts the robot as a child grandma has raised
-herself, and "take my job" is a modern anxiety delivered as a family
-joke, punchline in the final three words. The worker is training
-their own replacement, one picture at a time.
+Turn 3 -- candidates 9-16:
+ 9. Cybersecurity analyst: "I watch for burglars who never leave
+    their couch and lock doors that only exist on screens."
+    8/8/8/9 -- two images competing in one line.
+10. UX designer: "I move buttons around phone screens until your
+    finger finds the right one without thinking." 9/6/7/10 --
+    clearest of the set, mildest laugh.
+11. Social-media manager: "Grandma, I post on Facebook for a
+    funeral home, keeping it lively but not too lively."
+    10/10/9/9 -- see Turn 4.
+12. Drone-delivery operator: "I fly people's lunches over traffic
+    by remote control and apologise to any startled pigeons."
+    9/8/8/10 -- charming, pigeons steal focus from the job.
+13. Esports coach: "I coach teenagers to win video-game
+    tournaments their parents still insist are not a real job."
+    9/8/7/9 -- parents' line is funny, coach's work is vague.
+14. Airbnb host: "I rent my spare room to strangers through my
+    phone, then scrub it like family is visiting." 10/7/7/9 --
+    warm, low voltage.
+15. Pet-influencer manager: "I manage a dog's online fame; he
+    earns more than me and still chases his own tail." 9/9/8/9 --
+    dog wins the line, manager disappears.
+16. AI voice artist: "I recorded my voice once so a robot can
+    answer phones forever and never need a tea break." 9/8/8/9 --
+    tea break is grandma-native, setup is long.
 
-Revision pass on #11:
- - "Grandma, all day I tell a robot 'that's a cat, that's a bus,'
-   training it to eventually take my job." (20 words; "eventually"
-   is filler, "training" colder than the family metaphor)
- - "Grandma, I teach a robot 'cat, bus, cat' all day so one day it
-   can do my job without lunch breaks." (21; second laugh, but blurs
-   what the job is)
- - "I'm an AI trainer: all day I tell a robot 'that's a cat, that's
-   a bus,' training it to eventually take my job." (23; opens with
-   the jargon grandma does not know, delays the picture)
- - "Grandma, I spend all day telling a robot 'that's a cat, that's a
-   bus,' raising it to take my job." (20; wittiest compression)
- - Chosen (23 words): direct address, full spoken labelling exactly
-   as you would teach a toddler, "grow up" before the punchline;
-   reads aloud best as speech to a grandmother. Three extra words
-   buy warmth and rhythm.
+Turn 4 -- head-to-head. The final four were #1 (commitment), #7
+(bury the story), #2 (detox paradox) and #11 (funeral home).
+#2 is the tightest but reads as a riddle, not a job. #7 is sharp
+yet its laugh is at rich strangers, not with grandma. #1 has the
+best generational sting, but "swiping" asks grandma to decode the
+mechanism before she can laugh. #11 needs no decoding at all:
+Facebook and funeral home are both already in her world, the job
+(posting for a business) is concrete and real, and "lively" turns
+on itself -- the one place that must never be too lively. The
+punchline is the last four words and it is a wordplay she can
+repeat at church. That combination -- zero jargon, real employer,
+self-turning final word -- wins on merit.
+
+Turn 5 -- revision pass on #11:
+ - "I do social media for a funeral home, where the posts should
+   be lively but not too lively." ("social media" is the jargon
+   grandma does not use; "where the posts should be" is padding)
+ - "Grandma, I post on Facebook for a funeral home, keeping it
+   lively but not too lively." (16 words; first version run)
+ - Chosen after edit (15 words): "run a funeral home's Facebook
+   page" names the job in plain words, puts the funeral home
+   first for the surprise, and the comma before "but" gives the
+   spoken pause the punchline needs.
+
+Turn 6 -- final check: one sentence, 15 of 25 words, no jargon,
+job explained before the comma, laugh after it.
 """
 
 import os
 
 LINE = (
-    "Grandma, I spend all day telling a robot 'that's a cat, that's a bus' "
-    "so it can grow up and take my job."
+    "Grandma, I run a funeral home's Facebook page, "
+    "keeping it lively, but not too lively."
 )
 
 MAX_WORDS = 25
